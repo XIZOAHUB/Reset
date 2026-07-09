@@ -1,0 +1,6 @@
+{
+  "name": "RESET",
+  "description": "A daily recovery and productivity tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
